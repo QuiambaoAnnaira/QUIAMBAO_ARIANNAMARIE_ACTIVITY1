@@ -1,1 +1,1 @@
-this file is the feature text
+#this file is the feature text
